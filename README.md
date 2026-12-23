@@ -66,5 +66,5 @@
 ---
 
 <div align="center">
-  <i>Always learning, building, and automating one script at a time.</i>
+  <i>Always learning, building one script at a time.</i>
 </div>
