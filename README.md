@@ -56,7 +56,6 @@
 
 | Icon | Project | Stack | What It Does |
 | :---: | :--- | :--- | :--- |
-| 🎲 | **[Python Practice & Mini-Games](https://github.com/firojrhdt/python-practice)** | Python | CLI mini-games (`dice_rolling_solution.py`), loop exercises, and core logic scripts. |
 | 🩺 | **Healthcare Chatbot** | CNN, LangChain, Python | AI-powered assistant combining image classification and conversational RAG. |
 | 🎫 | **Automated Ticket Routing** | NLP, Scikit-Learn, ServiceNow | ML classification workflow to categorize and route IT support incidents. |
 | 🏠 | **Native Room Finder** | Web Stack | Web application built to help users discover and track local residential rooms. |
